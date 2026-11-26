@@ -15,3 +15,24 @@ for (const demo of document.querySelectorAll("[data-integration]")) {
     });
   }
 }
+
+for (const stage of document.querySelectorAll("[data-product-stage]")) {
+  const choices = stage.querySelector(".stage-controls");
+  if (!choices) continue;
+  const buttons = [...choices.querySelectorAll("button[aria-controls]")];
+  const panels = [...stage.querySelectorAll(".stage-panel")];
+
+  function select(active) {
+    for (const button of buttons) button.setAttribute("aria-pressed", String(button === active));
+    for (const panel of panels) {
+      panel.hidden = panel.id !== active.getAttribute("aria-controls");
+      if (panel.hidden) panel.querySelector("video")?.pause();
+    }
+  }
+
+  if (buttons.length) {
+    select(buttons[0]);
+    choices.hidden = false;
+    for (const button of buttons) button.addEventListener("click", () => select(button));
+  }
+}

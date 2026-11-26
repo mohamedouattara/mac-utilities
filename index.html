@@ -1,108 +1,76 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Notch and SysMon are independent Mac utilities that work together on your Mac.">
-    <title>Notch and SysMon for Mac</title><link rel="stylesheet" href="assets/site.css">
-    <script src="assets/integration.js" defer>
-    </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Two independent Mac apps that work together on the same Mac.">
+    <title>Notch and SysMon for Mac</title>
+    <link rel="stylesheet" href="assets/site.css">
+    <script src="assets/integration.js" defer></script>
   </head>
-  <body>
+  <body class="catalog">
     <a href="#main" class="skip">Skip to content</a>
     <header class="nav">
       <nav class="shell nav-inner" aria-label="Main">
-        <a class="brand" href="index.html" aria-current="page">Mac utilities</a>
-        <div class="nav-links">
-          <a href="notch/index.html">Notch</a><a href="sysmon/index.html">SysMon</a><a href="#together">Compatibility</a>
-        </div>
+        <a class="brand" href="index.html">Mac utilities</a>
+        <div class="nav-links"><a href="notch/index.html">Notch</a><a href="sysmon/index.html">SysMon</a><a class="nav-action" href="#together">Try together</a></div>
       </nav>
     </header>
     <main id="main">
-      <section class="hero">
-        <div class="shell">
-          <h1>
-            Stay on top of your Mac.
-          </h1>
-          <p>
-            Notch puts Claude Code and Codex in your Mac’s notch. SysMon shows what uses your Mac’s resources. Use either app on its own or connect them on the same Mac.
-          </p>
+      <section class="hero catalog-hero">
+        <div class="shell hero-copy">
+          <h1>Two apps.<br>One Mac.</h1>
+          <p>Notch puts conversations within reach. SysMon shows where your Mac’s power goes. Use either app on its own or run them together.</p>
         </div>
-      </section>
-      <section class="section">
-        <div class="shell cards two">
-          <article class="card product-card">
-            <img src="assets/notch.png" width="64" height="64" alt="">
-            <h2>
-              Notch
-            </h2>
-            <p>
-              Chat with Claude Code and Codex, then see requests that need your attention while you work.
-            </p>
-            <img class="capture gap" src="assets/notch-chat-poster.jpg" width="760" height="420" alt="A Notch conversation with a formatted SQL response">
-            <div class="actions">
-              <a class="button" href="notch/index.html">Explore Notch</a>
+        <div class="shell product-grid">
+          <article class="product-tile notch-tile">
+            <div class="product-tile-copy">
+              <div class="wordmark"><img src="assets/notch.png" width="34" height="34" alt="">Notch</div>
+              <h2>Pick up where your agent left off.</h2>
+              <a class="button secondary" href="notch/index.html">Explore Notch</a>
             </div>
+            <img class="product-shot" src="assets/notch-chat-poster.jpg" width="760" height="420" alt="Notch conversation with a formatted SQL response">
           </article>
-          <article class="card product-card">
-            <img src="assets/sysmon.png" width="64" height="64" alt="">
-            <h2>
-              SysMon
-            </h2>
-            <p>
-              Track battery life, resource usage and the apps drawing the most power.
-            </p>
-            <img class="capture gap" src="assets/sysmon-poster.jpg" width="760" height="484" alt="SysMon Battery life dashboard">
-            <div class="actions">
-              <a class="button" href="sysmon/index.html">Explore SysMon</a>
+          <article class="product-tile sysmon-tile">
+            <div class="product-tile-copy">
+              <div class="wordmark"><img src="assets/sysmon.png" width="34" height="34" alt="">SysMon</div>
+              <h2>Understand your battery life.</h2>
+              <a class="button secondary" href="sysmon/index.html">Explore SysMon</a>
             </div>
+            <img class="product-shot" src="assets/sysmon-poster.jpg" width="760" height="484" alt="SysMon’s Battery life dashboard">
           </article>
         </div>
       </section>
       <section class="section integration" id="together">
         <div class="shell" data-integration>
           <div class="section-head">
-            <p class="eyebrow">
-              Notch + SysMon
-            </p>
-            <h2>
-              From a battery event to your notch.
-            </h2>
-            <p>
-              SysMon measures and records. Notch displays the events when both apps are running. They communicate locally on your Mac.
-            </p>
+            <h2>From the battery to the notch.</h2>
+            <p>Try an example of how SysMon shares a power event with Notch when both apps are running.</p>
           </div>
-          <div class="demo-tabs" aria-label="Try a power event">
-            <button type="button" data-scenario="battery" aria-pressed="true">Unplug the Mac</button><button type="button" data-scenario="report" aria-pressed="false">Reconnect power</button><button type="button" data-scenario="usb" aria-pressed="false">Connect a USB device</button>
+          <div class="demo-tabs" role="group" aria-label="Choose a power event">
+            <button type="button" data-scenario="battery" aria-pressed="true">Unplug the Mac</button>
+            <button type="button" data-scenario="report" aria-pressed="false">Reconnect power</button>
+            <button type="button" data-scenario="usb" aria-pressed="false">Connect a USB device</button>
           </div>
           <div class="showcase" aria-live="polite">
             <article class="card">
-              <p class="preview-label">
-                SysMon detects
-              </p>
+              <p class="preview-label">SysMon detects</p>
               <div class="preview">
                 <strong data-copy>Mac unplugged</strong><span data-copy>Battery mode starts · SysMon tracks this session</span>
               </div>
             </article>
-            <span class="connection" aria-hidden="true">→</span>
             <article class="card">
-              <p class="preview-label">
-                Notch displays
-              </p>
+              <p class="preview-label">Notch displays</p>
               <div class="preview">
                 <strong class="status" data-copy>On battery</strong><span data-copy>The battery event appears in the notch</span>
               </div>
             </article>
           </div>
-          <p class="note">
-            Interactive example. SysMon keeps its dashboard and widgets when used alone. Notch keeps agent activities, media and notifications when used alone.
-          </p>
         </div>
       </section>
     </main>
     <footer>
-      <div class="shell">
-        <a href="notch/index.html">Notch</a> · <a href="sysmon/index.html">SysMon</a> · Built for macOS
-      </div>
+      <div class="shell footer-inner"><a href="notch/index.html">Notch for Mac</a><a href="sysmon/index.html">SysMon for Mac</a></div>
     </footer>
   </body>
 </html>

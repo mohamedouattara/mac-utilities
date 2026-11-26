@@ -1,60 +1,45 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="SysMon tracks battery life, power draw and system activity on your Mac.">
-    <title>SysMon for Mac</title><link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/sysmon.png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Track battery life, power draw and system activity on your Mac.">
+    <title>SysMon for Mac</title>
+    <link rel="stylesheet" href="../assets/site.css">
+    <link rel="icon" href="../assets/sysmon.png">
+    <script src="../assets/integration.js" defer></script>
   </head>
   <body class="sysmon">
     <a href="#main" class="skip">Skip to content</a>
     <header class="nav">
       <nav class="shell nav-inner" aria-label="Main">
-        <a class="brand" href="../index.html">Mac utilities</a>
+        <a class="brand" href="index.html"><img src="../assets/sysmon.png" alt="" width="27" height="27">SysMon</a>
         <div class="nav-links">
-          <a href="../notch/index.html">Notch</a><a href="index.html" aria-current="page">SysMon</a><a href="#plans">Plans</a><a href="#download">Download</a>
+          <a class="nav-jump" href="#demo">Demo</a>
+          <a class="nav-jump" href="#plans">Plans</a>
+          <a href="../notch/index.html">Notch</a>
+          <a class="nav-action" href="#download">Mac download</a>
         </div>
       </nav>
     </header>
     <main id="main">
-      <section class="hero">
-        <div class="shell">
-          <img class="hero-icon" src="../assets/sysmon.png" width="76" height="76" alt="">
-          <p class="eyebrow">
-            SysMon for Mac
-          </p>
-          <h1>
-            See what your Mac is using.
-          </h1>
-          <p>
-            Follow battery life, power draw and system activity from your menu bar. Find out what changed and which apps made the difference.
-          </p>
+      <section class="hero product-hero" id="demo">
+        <div class="shell hero-copy">
+          <div class="wordmark"><img src="../assets/sysmon.png" width="35" height="35" alt="">SysMon for Mac</div>
+          <h1>See where your<br>Mac’s power goes.</h1>
+          <p>Watch battery life, power draw and system activity from the menu bar. Review each session when you plug back in.</p>
           <div class="actions">
-            <a class="button" href="#download">Download for Mac</a><a class="button secondary" href="#demo">See SysMon in action</a>
+            <a class="button primary" href="#download">Mac download</a>
+            <a class="button secondary" href="#plans">See Free and Pro</a>
           </div>
+          <p class="system-note">Apple Silicon · macOS 14 or later · Download in preparation</p>
         </div>
-      </section>
-      <section class="section" id="demo">
-        <div class="shell feature-lead">
-          <div>
-            <p class="eyebrow">
-              Battery life
-            </p>
-            <h2>
-              Understand every session.
-            </h2>
-            <p>
-              See how much power the Mac is drawing and how long it may last. Reconnect to power to review the battery session.
-            </p>
-          </div>
-          <figure class="capture">
-            <video controls playsinline preload="none" poster="../assets/sysmon-poster.jpg" width="760" height="484" aria-label="SysMon Battery life demo">
-              <source src="../assets/sysmon.mp4" type="video/mp4">
-            </video>
-            <figcaption>
-              App recording showing the Battery life dashboard and session report.
-            </figcaption>
-          </figure>
-        </div>
+        <figure class="shell product-stage">
+          <video controls playsinline preload="none" poster="../assets/sysmon-poster.jpg" width="760" height="484" aria-label="SysMon Battery life dashboard and session report">
+            <source src="../assets/sysmon.mp4" type="video/mp4">
+          </video>
+          <figcaption><span>Battery life and session report</span></figcaption>
+        </figure>
       </section>
       <section class="section">
         <div class="shell">
@@ -63,9 +48,9 @@
               What can you monitor?
             </h2>
           </div>
-          <div class="cards">
-            <article class="card">
-              <div class="preview">
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-visual">
                 <strong>Battery life</strong><span>Power draw · time remaining · battery health</span>
                 <div class="bar" aria-hidden="true">
                   <i style="--fill:66%"></i>
@@ -78,8 +63,8 @@
                 See which apps are drawing power and review your session when you plug back in.
               </p>
             </article>
-            <article class="card">
-              <div class="preview">
+            <article class="feature-card">
+              <div class="feature-visual">
                 <strong>CPU &amp; memory</strong><span>Network · disk · GPU</span>
                 <div class="bar" aria-hidden="true">
                   <i style="--fill:37%"></i>
@@ -92,8 +77,8 @@
                 Open the dashboard for resource details and history.
               </p>
             </article>
-            <article class="card">
-              <div class="preview">
+            <article class="feature-card">
+              <div class="feature-visual">
                 <strong>Desktop widgets</strong><span>Battery life · network · resource usage</span>
               </div>
               <h3>
@@ -104,12 +89,9 @@
               </p>
             </article>
           </div>
-          <p class="note">
-            Illustrative cards. The app recording above shows the real dashboard.
-          </p>
         </div>
       </section>
-      <section class="section integration">
+      <section class="section integration" id="together">
         <div class="shell feature-lead">
           <div>
             <p class="eyebrow">
@@ -191,34 +173,24 @@
           </div>
         </div>
       </section>
-      <section class="section" id="download">
-        <div class="shell">
-          <div class="section-head">
-            <h2>
-              Install directly on your Mac.
-            </h2>
-            <p>
-              macOS 14 or later. The signed download is being prepared.
-            </p>
+      <section class="section install-section" id="download">
+        <div class="shell install-grid">
+          <div>
+            <h2>Install SysMon on your Mac.</h2>
+            <p class="system-note">Apple Silicon · macOS 14 or later</p>
+            <p class="release-status"><strong>Public download in preparation</strong><br>
+              The DMG will be available here once Apple notarization is complete.</p>
           </div>
-          <ol class="step-list">
-            <li>
-              Download SysMon.dmg
-            </li>
-            <li>
-              Drag SysMon to Applications
-            </li>
-            <li>
-              Open SysMon from the menu bar
-            </li>
+          <ol class="install-steps">
+            <li>Open the SysMon disk image.</li>
+            <li>Drag SysMon into Applications.</li>
+            <li>Open SysMon from Applications and find it in the menu bar.</li>
           </ol>
         </div>
       </section>
     </main>
     <footer>
-      <div class="shell">
-        <a href="../index.html">Mac utilities</a> · <a href="../notch/index.html">Notch for Mac</a>
-      </div>
+      <div class="shell footer-inner"><a href="../index.html">Mac utilities</a><a href="../notch/index.html">Notch for Mac</a></div>
     </footer>
   </body>
 </html>

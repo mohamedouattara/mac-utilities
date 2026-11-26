@@ -1,146 +1,94 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Notch brings agent activities, notifications and media controls to the top of your Mac screen.">
-    <title>Notch for Mac</title><link rel="stylesheet" href="../assets/site.css"><link rel="icon" href="../assets/notch.png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Chat with Claude Code and Codex in the notch on your Mac.">
+    <title>Notch for Mac</title>
+    <link rel="stylesheet" href="../assets/site.css">
+    <link rel="icon" href="../assets/notch.png">
+    <script src="../assets/integration.js" defer></script>
   </head>
-  <body>
+  <body class="notch">
     <a href="#main" class="skip">Skip to content</a>
     <header class="nav">
       <nav class="shell nav-inner" aria-label="Main">
-        <a class="brand" href="../index.html">Mac utilities</a>
+        <a class="brand" href="index.html"><img src="../assets/notch.png" alt="" width="27" height="27">Notch</a>
         <div class="nav-links">
-          <a href="index.html" aria-current="page">Notch</a><a href="../sysmon/index.html">SysMon</a><a href="#plans">Plans</a><a href="#download">Download</a>
+          <a class="nav-jump" href="#demo">Demo</a>
+          <a class="nav-jump" href="#plans">Plans</a>
+          <a href="../sysmon/index.html">SysMon</a>
+          <a class="nav-action" href="#download">Mac download</a>
         </div>
       </nav>
     </header>
     <main id="main">
-      <section class="hero">
-        <div class="shell">
-          <img class="hero-icon" src="../assets/notch.png" width="76" height="76" alt="">
-          <p class="eyebrow">
-            Notch for Mac
-          </p>
-          <h1>
-            Your AI conversation, one click away.
-          </h1>
-          <p>
-            Ask Claude Code or Codex from the notch, attach a document, and pick up a saved conversation. Notch also keeps agent requests visible while you work.
-          </p>
+      <section class="hero product-hero" id="demo">
+        <div class="shell hero-copy">
+          <div class="wordmark"><img src="../assets/notch.png" width="35" height="35" alt="">Notch for Mac</div>
+          <h1>A conversation<br>at the top of your Mac.</h1>
+          <p>Chat with Claude Code and Codex, then pick up requests from your agents without leaving your work.</p>
           <div class="actions">
-            <a class="button" href="#download">Download for Mac</a><a class="button secondary" href="#demo">Watch the chat demo</a>
+            <a class="button primary" href="#download">Mac download</a>
+            <a class="button secondary" href="#plans">See Free and Pro</a>
           </div>
+          <p class="system-note">Apple Silicon · macOS 14 or later · Download in preparation</p>
         </div>
-      </section>
-      <section class="section" id="demo">
-        <div class="shell feature-lead">
-          <div>
-            <p class="eyebrow">
-              Conversation
-            </p>
-            <h2>
-              Keep the conversation going.
-            </h2>
-            <p>
-              Choose the model and reasoning effort. Check token usage by model, analyze a text file or PDF, and open your most recent saved chats from the start screen.
-            </p>
-            <article class="card gap">
-              <p class="preview-label">
-                Example · Claude Code reaches its usage limit
-              </p>
-              <div class="preview">
-                <strong>Continuing with Codex</strong><span>Your conversation stays in context.</span><small>Verified and Debate are paused while Claude Code is unavailable.</small>
-              </div>
-            </article>
-          </div>
-          <figure class="capture">
-            <video controls playsinline preload="none" poster="../assets/notch-chat-poster.jpg" width="760" height="420" aria-label="Notch chat with a SQL example">
+        <figure class="shell product-stage" data-product-stage>
+          <figcaption class="stage-controls" hidden aria-label="Choose a Notch demo">
+            <button type="button" aria-pressed="true" aria-controls="notch-chat-demo">Chat</button>
+            <button type="button" aria-pressed="false" aria-controls="notch-activity-demo">Live activities</button>
+          </figcaption>
+          <div class="stage-panel" id="notch-chat-demo">
+            <video controls playsinline preload="none" poster="../assets/notch-chat-poster.jpg" width="760" height="420" aria-label="Notch chat with a formatted SQL response">
               <source src="../assets/notch-chat.mp4" type="video/mp4">
             </video>
-            <figcaption>
-              Chat recording showing a Markdown table and a SQL code block.
-            </figcaption>
-          </figure>
-        </div>
-      </section>
-      <section class="section">
-        <div class="shell feature-lead">
-          <div>
-            <p class="eyebrow">
-              Live activities
-            </p>
-            <h2>
-              From glance to action.
-            </h2>
-            <p>
-              See the project that needs you. Open its terminal or handle a Claude Code request from the notch. Codex can flag a permission request or a finished turn through its local hooks.
-            </p>
           </div>
-          <figure class="capture">
-            <video controls playsinline preload="none" poster="../assets/notch-poster.jpg" width="760" height="420" aria-label="Notch activity demo">
+          <div class="stage-panel" id="notch-activity-demo">
+            <video controls playsinline preload="none" poster="../assets/notch-poster.jpg" width="760" height="420" aria-label="Notch live activities and agent requests">
               <source src="../assets/notch.mp4" type="video/mp4">
             </video>
-            <figcaption>
-              App recording showing the island, agent requests and power events.
-            </figcaption>
-          </figure>
-        </div>
+          </div>
+        </figure>
       </section>
       <section class="section">
         <div class="shell">
           <div class="section-head">
-            <h2>
-              What fits in the notch?
-            </h2>
-            <p>
-              Choose the signals that deserve a place at the top of your screen.
-            </p>
+            <h2>Stay in the conversation.</h2>
+            <p>Pick a model and reasoning effort, attach a document, or resume a saved chat.</p>
           </div>
-          <div class="cards">
-            <article class="card">
-              <div class="preview">
-                <strong class="status">Permission requested</strong><span>Claude Code · review in the terminal</span>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-visual message-visual" aria-hidden="true">
+                <span>Claude Code</span>
+                <strong>Continuing with Codex</strong>
+                <small>Conversation context retained</small>
               </div>
-              <h3>
-                Agent requests
-              </h3>
-              <p>
-                Keep pending requests visible while you work. Open activities from the island or with Control–Option–A.
-              </p>
+              <h3>Switch models mid-chat</h3>
+              <p>When one agent hits a usage limit, Quick chat can continue with the other. Verified and Debate show why they pause.</p>
             </article>
-            <article class="card">
-              <div class="preview">
-                <strong>Messages</strong><span>Show quietly</span><small>Preview text hidden</small>
+            <article class="feature-card">
+              <div class="feature-visual message-visual" aria-hidden="true">
+                <span class="status">Claude Code</span>
+                <strong>Permission requested</strong>
+                <small>Open the request from the notch</small>
               </div>
-              <h3>
-                App notifications
-              </h3>
-              <p>
-                Choose which apps can open the island. Hide message details when you share your screen.
-              </p>
+              <h3>See what needs you</h3>
+              <p>Pick up an agent request from the island or open the activity list with Control–Option–A.</p>
             </article>
-            <article class="card">
-              <div class="preview">
-                <strong>Now playing</strong><span>Previous · Play/Pause · Next</span>
-                <div class="bar" aria-hidden="true">
-                  <i style="--fill:57%"></i>
-                </div>
+            <article class="feature-card">
+              <div class="feature-visual message-visual" aria-hidden="true">
+                <span>Now playing</span>
+                <strong>Media controls</strong>
+                <div class="bar"><i style="--fill:57%"></i></div>
               </div>
-              <h3>
-                Media controls
-              </h3>
-              <p>
-                See the track and control playback. The live waveform runs only while the player is open.
-              </p>
+              <h3>Keep useful controls nearby</h3>
+              <p>Control playback and choose which apps can show notifications in the notch.</p>
             </article>
           </div>
-          <p class="note">
-            Illustrative cards. The app recording above shows the real interface.
-          </p>
         </div>
       </section>
-      <section class="section integration">
+      <section class="section integration" id="together">
         <div class="shell feature-lead">
           <div>
             <p class="eyebrow">
@@ -233,34 +181,24 @@
           </details>
         </div>
       </section>
-      <section class="section" id="download">
-        <div class="shell">
-          <div class="section-head">
-            <h2>
-              Install directly on your Mac.
-            </h2>
-            <p>
-              macOS 14 or later. The signed download is being prepared.
-            </p>
+      <section class="section install-section" id="download">
+        <div class="shell install-grid">
+          <div>
+            <h2>Install Notch on your Mac.</h2>
+            <p class="system-note">Apple Silicon · macOS 14 or later</p>
+            <p class="release-status"><strong>Public download in preparation</strong><br>
+              The DMG will be available here once Apple notarization is complete.</p>
           </div>
-          <ol class="step-list">
-            <li>
-              Download Notch.dmg
-            </li>
-            <li>
-              Drag Notch to Applications
-            </li>
-            <li>
-              Open Notch and try the sample activity
-            </li>
+          <ol class="install-steps">
+            <li>Open the Notch disk image.</li>
+            <li>Drag Notch into Applications.</li>
+            <li>Open Notch and click the notch to start a chat.</li>
           </ol>
         </div>
       </section>
     </main>
     <footer>
-      <div class="shell">
-        <a href="../index.html">Mac utilities</a> · <a href="../sysmon/index.html">SysMon for Mac</a>
-      </div>
+      <div class="shell footer-inner"><a href="../index.html">Mac utilities</a><a href="../sysmon/index.html">SysMon for Mac</a></div>
     </footer>
   </body>
 </html>
