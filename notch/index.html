@@ -36,9 +36,20 @@
         </div>
         <figure class="shell product-stage" data-product-stage>
           <figcaption class="stage-controls" hidden aria-label="Choose a Notch demo">
-            <button type="button" aria-pressed="true" aria-controls="notch-chat-demo">Chat</button>
+            <button type="button" aria-pressed="true" aria-controls="notch-debate-demo">Agent debate</button>
+            <button type="button" aria-pressed="false" aria-controls="notch-chat-demo">Chat</button>
             <button type="button" aria-pressed="false" aria-controls="notch-activity-demo">Live activities</button>
           </figcaption>
+          <div class="stage-panel debate-panel" id="notch-debate-demo">
+            <div class="debate-replay" data-replay>
+              <img id="product-debate-replay" src="../assets/notch-debate-still.webp" data-animated="../assets/notch-debate.webp" width="1100" height="1003" alt="Notch in Debate mode with both agent icons and the IEA headline check">
+              <div class="replay-controls">
+                <button type="button" class="button secondary" aria-controls="product-debate-replay" hidden>Play capture</button>
+                <a href="../assets/notch-debate.webp">Open animated image</a>
+                <span class="replay-meta">Real capture · 71 seconds condensed</span>
+              </div>
+            </div>
+          </div>
           <div class="stage-panel" id="notch-chat-demo">
             <video controls playsinline preload="none" poster="../assets/notch-chat-poster.jpg" width="760" height="420" aria-label="Notch chat with a formatted SQL response">
               <source src="../assets/notch-chat.mp4" type="video/mp4">
@@ -50,6 +61,39 @@
             </video>
           </div>
         </figure>
+      </section>
+      <section class="section case-study" id="debate">
+        <div class="shell case-grid">
+          <div>
+            <h2>Which comparison holds up?</h2>
+            <p>In this real debate, Notch gave Claude Code and Codex the same question about the IEA’s World Energy Outlook, published on 19 November 2026.</p>
+            <ol class="debate-steps">
+              <li><strong>Independent answers.</strong> Each agent checks the claim against the IEA.</li>
+              <li><strong>Cross-critique.</strong> Each agent checks the other’s answer when their conclusions differ.</li>
+              <li><strong>Synthesis.</strong> Electricity demand grew about twice as fast as total energy demand, and about 14% faster than GDP.</li>
+            </ol>
+          </div>
+          <figure class="evidence" aria-labelledby="growth-heading">
+              <h3 id="growth-heading">Annual global growth since 2019</h3>
+              <p class="chart-unit">Average annual change (%)</p>
+              <dl class="growth-bars">
+                <div>
+                  <dt>Electricity demand</dt><dd>3.3%</dd>
+                  <dd class="growth-track" aria-hidden="true"><i style="--fill:82.5%"></i></dd>
+                </div>
+                <div>
+                  <dt>GDP</dt><dd>2.9%</dd>
+                  <dd class="growth-track" aria-hidden="true"><i style="--fill:72.5%"></i></dd>
+                </div>
+                <div>
+                  <dt>Total energy demand</dt><dd>1.5%</dd>
+                  <dd class="growth-track" aria-hidden="true"><i style="--fill:37.5%"></i></dd>
+                </div>
+              </dl>
+              <div class="growth-axis" aria-hidden="true"><span>0%</span><span>1%</span><span>2%</span><span>3%</span><span>4%</span></div>
+              <figcaption>Source: <a href="https://www.iea.org/reports/world-energy-outlook-2026/executive-summary">IEA, World Energy Outlook 2026</a> (19 November 2026)</figcaption>
+            </figure>
+        </div>
       </section>
       <section class="section">
         <div class="shell">

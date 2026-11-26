@@ -16,6 +16,26 @@ for (const demo of document.querySelectorAll("[data-integration]")) {
   }
 }
 
+const replays = new WeakMap();
+for (const replay of document.querySelectorAll("[data-replay]")) {
+  const image = replay.querySelector("img[data-animated]");
+  const button = replay.querySelector("button");
+  if (!image || !button) continue;
+  const still = image.getAttribute("src");
+  let playing = false;
+
+  function setPlaying(value) {
+    if (playing === value) return;
+    playing = value;
+    image.src = playing ? image.dataset.animated : still;
+    button.textContent = playing ? "Stop animation" : "Play capture";
+  }
+
+  replays.set(replay, setPlaying);
+  button.addEventListener("click", () => setPlaying(!playing));
+  button.hidden = false;
+}
+
 for (const stage of document.querySelectorAll("[data-product-stage]")) {
   const choices = stage.querySelector(".stage-controls");
   if (!choices) continue;
@@ -26,7 +46,11 @@ for (const stage of document.querySelectorAll("[data-product-stage]")) {
     for (const button of buttons) button.setAttribute("aria-pressed", String(button === active));
     for (const panel of panels) {
       panel.hidden = panel.id !== active.getAttribute("aria-controls");
-      if (panel.hidden) panel.querySelector("video")?.pause();
+      if (panel.hidden) {
+        panel.querySelector("video")?.pause();
+        const replay = panel.querySelector("[data-replay]");
+        if (replay) replays.get(replay)?.(false);
+      }
     }
   }
 
